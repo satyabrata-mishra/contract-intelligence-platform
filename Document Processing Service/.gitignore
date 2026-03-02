@@ -1,0 +1,6 @@
+# =========================
+# Python bytecode & cache
+# =========================
+app/__pycache__/
+app/Unit Testing/
+*.pdf
